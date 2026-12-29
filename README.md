@@ -22,8 +22,7 @@ An asynchronous high-concurrency Telegram bot built on top of **aiogram 3.x** th
 *   **Persistent User Logging:** Integrates a local `SQLite` backend to register users and track distinct profile visits.
 *   **Project Showcase:** Displays summaries of technical open-source scripts (SysPulse, FastSysPulse, NetPulse) and custom Unix desktop desktop configurations (Arch Linux rice).
 *   **Telegram WebApp Support:** Supports launching immersive integrated applications via WebApp interfaces right within the chat screen.
-*   **Anonymous Traffic Routing:** Features a secure reverse-proxy feedback tunnel. Visitors can send messages, and the creator can respond using the Telegram `Reply` function directly without exposing their personal account identity.
-
+  
 ---
 
 ## ⚡ Technical Stack
